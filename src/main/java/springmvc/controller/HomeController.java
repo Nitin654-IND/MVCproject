@@ -17,13 +17,13 @@ public class HomeController {
     {
         System.out.println("This is home url");
 
-        model.addAttribute("name","Billo bageya da ki kregi");
+        model.addAttribute("name","nitin_rajput");
         model.addAttribute("ID",654);
 
         List<String> dost=new ArrayList<>();
-        dost.add("mangru");
-        dost.add("bulla");
-        dost.add("chikne");
+        dost.add("monkey");
+        dost.add("cat");
+        dost.add("rat");
 
 
         model.addAttribute("A",dost);
@@ -49,7 +49,7 @@ public class HomeController {
     public ModelAndView help()
     {
         ModelAndView mv=new ModelAndView();
-        mv.addObject("name","PremAnand Baba");
+        mv.addObject("name","Prem");
         mv.addObject("Age","55");
 
 
